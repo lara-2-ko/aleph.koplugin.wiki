@@ -4,7 +4,7 @@ Installing Aleph takes about five minutes: download one zip, copy one folder to 
 
 - An e-reader with **KOReader** already installed (Aleph is tested on Kindle Paperwhite and Kindle Colorsoft with KOReader 2026.07.1)
 - A computer and a USB cable for your e-reader
-- **Zen UI (ZenOS) and Simple UI turned off** — they don't work alongside Aleph. Disable them in KOReader under **Tools → More tools → Plugin management**, then restart.
+- **If Zen UI (ZenOS) or Simple UI are installed turned them off** — they don't work alongside Aleph. Disable them in KOReader under **Tools → More tools → Plugin management**, then restart.
 
 ## Step 1 — Download Aleph
 
@@ -14,6 +14,8 @@ Installing Aleph takes about five minutes: download one zip, copy one folder to 
 4. Unzip it. You should now have a folder called **aleph.koplugin**.
 
 ## Step 2 — Find KOReader's plugins folder
+
+> **Kindle users: exit KOReader first.** While KOReader is open, your computer won't see the Kindle. Tap the top of the screen, open the **gear/tools menu → Exit → Exit**, and wait until you're back on the normal Kindle home screen. Then plug in the cable.
 
 Plug your e-reader into the computer with the USB cable. It shows up like a USB stick. Open it and go to the **plugins** folder inside KOReader's folder:
 
