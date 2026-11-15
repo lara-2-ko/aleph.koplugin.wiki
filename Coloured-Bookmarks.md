@@ -13,6 +13,8 @@ A list of colours drops from the corner. Tap a colour. The list also has the cur
 
 The next bookmark starts with the colour you used last. The first one is Blue.
 
+<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/bookmark-colours.png" alt="The list of bookmark colours" width="300">
+
 ## On the page
 The corner shows a **ribbon in the bookmark's colour**. On black-and-white screens the colours are shades of grey.
 
