@@ -13,11 +13,13 @@
 - [Night profile](Night-Profile)
 - [Owner information](Owner-Information)
 - [Library and sorting](Library-and-Sorting)
+- [Search](Search)
 - [Coloured bookmarks](Coloured-Bookmarks)
 - [X-Ray](X-Ray)
 - [Book margins and page turner battery](Book-Margins-and-Page-Turner-Battery)
 - [Buttons and gestures](Buttons-and-Gestures)
 - [Settings reference](Settings-Reference)
+- [Languages](Languages)
 
 **With other plugins**
 - [Sync two e-readers](Sync-Two-E-Readers)
