@@ -4,7 +4,7 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 
 **New in 1.2.0:** Literary clock, Wallpaper, Night profile, Owner information, Coloured bookmarks, X-Ray, Page turner battery, Sort by last name, Sync in one tap and the Goodreads tools. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases).
 
-![Aleph home dashboard](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png)
+<p align="center"><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png" alt="Aleph Home" width="360"></p>
 
 ## Start here
 - **[[Installation Guide]]** — install Aleph in about five minutes
@@ -33,6 +33,18 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 - [Sync two e-readers](Sync-Two-E-Readers)
 - [Goodreads](Goodreads)
 - [Goodreads cookie extension](Goodreads-Cookie-Extension)
+
+## Screenshots
+<table>
+  <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png" alt="Home" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-details.png" alt="Book details" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/series.png" alt="Series" width="240"></td></tr>
+  <tr><td align="center">Home</td><td align="center">Book details</td><td align="center">Series</td></tr>
+  <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/authors.png" alt="Authors" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/library-sort-filter.png" alt="Sort and filter" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/reader-menu.png" alt="Reader menu" width="240"></td></tr>
+  <tr><td align="center">Authors</td><td align="center">Sort and filter</td><td align="center">Reader menu</td></tr>
+  <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/bookmarks.png" alt="Bookmarks" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/highlight-style.png" alt="Highlight style and colour" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/pinned-picture.png" alt="Pinned pictures" width="240"></td></tr>
+  <tr><td align="center">Bookmarks</td><td align="center">Highlight style and colour</td><td align="center">Pinned pictures</td></tr>
+</table>
+
+More on the [[Screenshots]] page and the [repository page](https://github.com/lara-2-ko/aleph.koplugin#screenshots).
 
 ## Compatibility
 - Tested with KOReader 2026.07.1 on Kindle Paperwhite and Kindle Colorsoft. Other devices should work but are unverified.
