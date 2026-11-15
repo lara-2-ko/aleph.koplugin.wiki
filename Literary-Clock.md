@@ -2,6 +2,10 @@
 
 A Home widget that tells the time with a line from a book that mentions it.
 
+<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/literary-clock.png" alt="The Literary clock widget at 10:43" width="500">
+
+*The Literary clock at 10:43, on a Home with a wallpaper ([whole screen](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-wallpaper.png)).*
+
 ## Adding it
 1. Hold a widget on Home (or **Settings → Home → Customize Home**).
 2. Tap **+ Add widget → Decor → Literary clock**.
