@@ -15,6 +15,7 @@ Open **Aleph → Menu → Settings**. Pages too tall for the screen are split in
 | Reader → Page browser on swipe up | Open Aleph's page browser from a bottom-edge swipe | On |
 | Reader → Pinned pages | Position the badge and choose the drawer side | Bottom-right badge; right drawer |
 | Reader → Choose a colour when bookmarking | Show the list of bookmark colours when a page is bookmarked; bookmarks appear as a ribbon in their colour | On; Blue first, then the colour used last |
+| Reader → Search like a Kindle | Every result on a page, a bar to go through them, and a way back to your page ([Search](Search)) | On |
 | Top menu | Enable Controls and Apps tabs | On, unless standalone Quick Top Bar takes precedence |
 | Top menu → Apps | Show/hide apps, change icons and arrange their order | Apps shown by default |
 | Top menu appearance | Outline around icons, Controls/Apps tab icons; brightness/warmth sliders: Knob, Bar, Notched or Dots | Outline on; Knob sliders |
