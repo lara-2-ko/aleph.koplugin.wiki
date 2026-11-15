@@ -1,0 +1,27 @@
+**[[Aleph|Home]]**
+
+**Start here**
+- [[Installation Guide]]
+- [[Updating Aleph|Updating]]
+- [[Troubleshooting]]
+- [[Screenshots]]
+
+**Using Aleph**
+- [Home screen and widgets](Home-Screen-and-Widgets)
+- [Literary clock](Literary-Clock)
+- [Wallpaper](Wallpaper)
+- [Night profile](Night-Profile)
+- [Owner information](Owner-Information)
+- [Library and sorting](Library-and-Sorting)
+- [Coloured bookmarks](Coloured-Bookmarks)
+- [X-Ray](X-Ray)
+- [Book margins and page turner battery](Book-Margins-and-Page-Turner-Battery)
+- [Buttons and gestures](Buttons-and-Gestures)
+- [Settings reference](Settings-Reference)
+
+**With other plugins**
+- [Sync two e-readers](Sync-Two-E-Readers)
+- [Goodreads](Goodreads)
+- [Goodreads cookie extension](Goodreads-Cookie-Extension)
+
+[⬇ Latest release](https://github.com/lara-2-ko/aleph.koplugin/releases/latest)
