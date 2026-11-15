@@ -4,7 +4,7 @@ What each part of Aleph looks like.
 
 ### Home
 
-![Home](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-2.png)
+![Home](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png)
 
 ### Home with a wallpaper
 
