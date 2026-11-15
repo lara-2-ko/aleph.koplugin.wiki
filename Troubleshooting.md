@@ -10,7 +10,6 @@
 | Menus look doubled or fight each other | A menu restyling plugin is on: turn off **Settings → Home → Aleph dialogs**. |
 | Settings cut off or no way back at a large interface size | Fixed in 1.2.7: Settings comes in pages. Update Aleph. |
 | Text too small | **Settings → Home → Interface size**, up to 1.5×. |
-| Night profile does nothing | The `2-night-profile.lua` patch is still in `koreader/patches`: delete it and restart. |
 | Bookmark colour list doesn't appear | Check **Settings → Reader → Choose a colour when bookmarking**. |
 | Page turner battery missing | See [Book margins and page turner battery](Book-Margins-and-Page-Turner-Battery#not-showing). |
 | Goodreads sign-in fails | See [Goodreads cookie extension](Goodreads-Cookie-Extension#troubleshooting). |
