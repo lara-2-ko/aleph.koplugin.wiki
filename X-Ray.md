@@ -50,7 +50,7 @@ Nothing is sent anywhere: names are found from capital letters in the text.
 Add a key for **Claude, OpenAI, Gemini** or another OpenAI-style service in **Settings → X-Ray**. The key is stored as typed in KOReader's settings file.
 
 - **Describe with AI:** in a book's X-Ray. Sends the title, author, how far you are, and two short excerpts per name from pages already read. It adds what each name is, plus **People / Places / Other** filters. Ask again later in the book to update it.
-- **Story** tab → **Update the story:** sends the text of the chapters you have read, and nothing past your page. You get a short summary of each chapter and **"the story so far"**. It runs in the background. Later updates send only what you have read since.
+- **Story** tab → **Update the story:** sends the text of the chapters you have read, and nothing past your page. You get a short summary of each chapter and **"the story so far"**. It runs in the background. Later updates send only what you have read since. Tap a chapter to read its summary whole; the **‹ ›** buttons beside **The story** and **Go to chapter** (or a sideways swipe) move to the summaries before and after it.
 - **The book before:** for a book in a series (not the first). If the previous book is in your library and has its own Story on this device, the recap is written from that. Otherwise the AI is asked what it knows from the title alone, and the answer is marked as such, since it can be wrong.
 - **Recap after a break:** when you open a book you haven't read for a while, or one marked On hold, Aleph asks once whether you want the story so far. Nothing is sent unless you say yes.
 
