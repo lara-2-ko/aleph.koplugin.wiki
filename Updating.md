@@ -1,6 +1,8 @@
 1. Download the new **aleph.koplugin.zip** from the [releases page](https://github.com/lara-2-ko/aleph.koplugin/releases/latest) and unzip it.
-2. Connect your e-reader and open KOReader's **plugins** folder (see [[Step 2 of the Installation Guide|Installation-Guide#step-2--find-koreaders-plugins-folder]]).
-3. Replace the old **aleph.koplugin** folder with the new one.
-4. Restart KOReader.
+2. Connect your e-reader and open KOReader's **plugins** folder (see [[Step 2 of the Installation Guide|Installation-Guide#step-2--find-koreaders-plugins-folder]]). Kindle users: exit KOReader first.
+3. Delete the old **aleph.koplugin** folder, then copy the new one in its place. Deleting first makes sure no old files are left behind.
+4. Safely eject, then restart KOReader.
 
-Your settings and library data are kept.
+Your settings, Home layouts, pins, bookmarks and library are kept: they are stored in KOReader's own settings, not in the plugin folder.
+
+**What changed in each version:** see the [releases page](https://github.com/lara-2-ko/aleph.koplugin/releases).
