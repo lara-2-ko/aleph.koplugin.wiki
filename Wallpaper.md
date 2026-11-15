@@ -7,7 +7,7 @@ A picture behind every page of Home.
 2. Tap **+ Add wallpaper** (next to + Add widget).
 3. Choose a picture on your device: JPG, PNG, WebP, GIF, BMP or SVG.
 
-<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-wallpaper.png" alt="Home with a wallpaper" width="300">
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-wallpaper.png" alt="Home with a wallpaper" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/wallpaper-sheet.png" alt="The wallpaper options" width="280"></td></tr><tr><td align="center">Home with a wallpaper</td><td align="center">The wallpaper options</td></tr></table>
 
 ## Options
 | Option | What it does |
