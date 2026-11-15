@@ -32,6 +32,7 @@ Nothing is sent anywhere: names are found from capital letters in the text.
 ## Options (Settings → X-Ray)
 
 <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-xray.png" alt="Settings → X-Ray" width="300">
+
 | Option | What it does | Default |
 |---|---|---|
 | **Underline names** | A thin line under each name on the page. This is the only part that works as pages turn; turn it off if page turns feel slower. | Off |
