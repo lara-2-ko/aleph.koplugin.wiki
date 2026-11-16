@@ -6,7 +6,7 @@ Use it whenever the plugin's Goodreads session expires.
 
 You need:
 
-- the **Goodreads plugin by advokatb** installed in KOReader;
+- the **[Goodreads plugin by advokatb](https://github.com/advokatb/goodreads.koplugin/releases)** installed in KOReader;
 - a computer **signed in to goodreads.com**, on **the same network** as the e-reader.
 
 Download it from the [Releases page](https://github.com/lara-2-ko/aleph.koplugin/releases).
