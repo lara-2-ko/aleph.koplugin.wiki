@@ -21,9 +21,11 @@
 - [Settings reference](Settings-Reference)
 - [Languages](Languages)
 
-**With other plugins**
-- [Sync two e-readers](Sync-Two-E-Readers)
+**Goodreads**
 - [Goodreads](Goodreads)
 - [Goodreads cookie extension](Goodreads-Cookie-Extension)
+
+**With other plugins**
+- [Sync two e-readers](Sync-Two-E-Readers)
 
 [⬇ Latest release](https://github.com/lara-2-ko/aleph.koplugin/releases/latest)
