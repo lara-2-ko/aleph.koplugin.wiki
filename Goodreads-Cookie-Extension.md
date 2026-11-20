@@ -1,12 +1,12 @@
 # Goodreads cookie extension
 
-**Aleph Goodreads cookie** is a small browser extension. It sends your goodreads.com sign-in from your computer's browser to the **Goodreads plugin** on your e-reader, through Aleph's **Goodreads sign-in** screen.
+**Aleph Goodreads cookie** is a small browser extension. It sends your goodreads.com sign-in from your computer's browser to Aleph on your e-reader, through Aleph's **Goodreads sign-in** screen.
 
-Use it whenever the plugin's Goodreads session expires.
+Use it to sign in the first time, and whenever the sign-in expires (**Settings → Library → Goodreads sign-in** says **Not signed in**).
 
 You need:
 
-- the **[Goodreads plugin by advokatb](https://github.com/advokatb/goodreads.koplugin/releases)** installed in KOReader;
+- Aleph 1.3.0 or newer (Goodreads is built in; no other plugin needed). With Aleph 1.2, the [Goodreads plugin by advokatb](https://github.com/advokatb/goodreads.koplugin/releases) was needed;
 - a computer **signed in to goodreads.com**, on **the same network** as the e-reader.
 
 Download it from the [Releases page](https://github.com/lara-2-ko/aleph.koplugin/releases).
@@ -29,7 +29,7 @@ The browser may mention an unknown key, `browser_specific_settings`. It is for F
 2. On the e-reader: **Aleph → Menu → Settings → Library → Goodreads sign-in**. It shows an **address** (like `192.168.1.23:8769`) and a **four-digit code**. Keep that screen open.
 3. On the computer, click the extension's icon. A tab opens. Enter the address and the code, then press **Send**.
 4. The first time, the browser asks permission to read goodreads.com cookies and to reach the e-reader's address. Allow it.
-5. **"Sent. … the Goodreads plugin is signed in again"** means it worked. The e-reader says so too.
+5. **"Sent."** in the extension means it worked. The e-reader says **"Cookie received and saved. Goodreads is signed in again."**, and the sign-in row says **Signed in**.
 
 <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/goodreads-sign-in.png" alt="The Goodreads sign-in screen (address and code blurred)" width="300">
 
