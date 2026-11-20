@@ -5,4 +5,6 @@
 
 Your settings, Home layouts, pins, bookmarks and library are kept: they are stored in KOReader's own settings, not in the plugin folder.
 
+**Updating from 1.2 to 1.3:** Goodreads is now built into Aleph. If you use the Goodreads plugin by advokatb, Aleph says so when KOReader starts and offers to turn it off; your Goodreads sign-in, settings and book links carry over. See [Goodreads](Goodreads).
+
 **What changed in each version:** see the [releases page](https://github.com/lara-2-ko/aleph.koplugin/releases).
