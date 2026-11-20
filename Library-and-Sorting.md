@@ -7,6 +7,10 @@ In the library, tap the **sort/filter** button. Choose **Done**, or tap outside 
 
 **Sort by:** Title, **Author (by first or last name)**, Series, Added or Read. Any of these can be reversed.
 
+**Progress** (new in 1.3.0): with **Show** set to **Reading**, Sort by has a sixth choice, **Progress**: **Most read** or **Least read** first.
+
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/library-sort-progress.png" alt="Sort by Progress" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/library-reading-progress.png" alt="Reading, most read first" width="280"></td></tr><tr><td align="center">Sort by Progress</td><td align="center">Reading, most read first</td></tr></table>
+
 **Filter by:** reading status, collection, genre and format, plus the extra filters below.
 
 ### Sorting authors by last name
@@ -31,7 +35,24 @@ These are off by default, because Aleph has to open every book once to read its 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/filter-pages.png" alt="Pages filter" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/filter-released.png" alt="Released filter" width="280"></td></tr><tr><td align="center">Pages filter</td><td align="center">Released filter</td></tr></table>
 
+## Collections
+**Filter by collection** in Sort and filter, or open **Collections** from Home's Library page.
+
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/collections.png" alt="The collection list" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/collection-rename-delete.png" alt="Rename or delete" width="280"></td></tr><tr><td align="center">The collection list</td><td align="center">Hold a collection: Rename or Delete</td></tr></table>
+
+### Rename or delete (new in 1.3.0)
+**Hold a collection** in the list for **Rename** and **Delete**. Deleting a collection keeps its books. **Favorites** is KOReader's own and can't be renamed or deleted.
+
+### Collections from Calibre (new in 1.3.0)
+**Settings → Library → Collections from Calibre** (on unless you turn it off). In Calibre, make a column with the lookup name **collections** (`#collections`), either like tags or as text with commas. Each book then joins the KOReader collections of those names, made when missing.
+
+- Aleph reads it from the book itself (Calibre writes it into the EPUB when it sends the book), from a `metadata.opf` next to the book, or from Calibre's `metadata.calibre` on the device.
+- **Calibre leads for what it placed:** send a book again without a collection and Aleph takes it out. Collections you made on the device, and books you added to them yourself, are never touched.
+- Renaming or deleting a collection that comes from Calibre: Aleph warns that it will come back with its books the next time it reads Calibre's column. To change it for good, change it in Calibre and send the books again.
+- Each book is read once, and again only when its file changes, in the background.
+
 ## Book pages
+- **Tap the author's name** (new in 1.3.0) to see their other books.
 - **Half-star ratings:** tap the **left half** of a star for a half star, the right half for a whole one. Tap the same rating again to clear it. KOReader's own screens show whole stars only (4.5 shows as 4).
 - **Language** is shown by name.
 - **Pages** comes from Calibre's page count when there is one. Otherwise it says "Pages in KOReader", which changes with font and margins.
