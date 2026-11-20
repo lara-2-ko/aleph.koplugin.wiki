@@ -2,11 +2,13 @@
 
 Aleph is a KOReader plugin that turns your e-reader into a library home: a dashboard of your books, series in reading order, authors, bookmarks, highlights and more.
 
+**New in 1.3.0:** [Goodreads built in](Goodreads), fourteen new [widgets](Home-Screen-and-Widgets#new-in-130) (Goals, Reading DNA, Reading bingo, Weather, Hours read, Time read, Books and pages and more), a richer [X-Ray](X-Ray) name card, [Collections from Calibre](Library-and-Sorting#collections) with rename and delete, [fonts for Home](Home-Screen-and-Widgets#font), Aleph in [French and Italian](Languages), and a lighter, steadier Aleph on low-memory devices. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.3.0).
+
 **New in 1.2.7:** [Kindle-style search](Search), Aleph in [Brazilian Portuguese and Spanish](Languages), Settings that fit at any interface size, and ready-made [wallpapers](Wallpaper#ready-made-wallpapers).
 
 **New in 1.2.0:** Literary clock, Wallpaper, Night profile, Owner information, Coloured bookmarks, X-Ray, Page turner battery, Sort by last name, Sync in one tap and the Goodreads tools. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases).
 
-<p align="center"><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png" alt="Aleph Home" width="360"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-1-3.png" alt="Aleph Home" width="360"></p>
 
 ## Start here
 - **[[Installation Guide]]** — install Aleph in about five minutes
@@ -32,15 +34,23 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 - [Book margins and page turner battery](Book-Margins-and-Page-Turner-Battery)
 - [Buttons and gestures](Buttons-and-Gestures)
 
+## Goodreads
+- [Goodreads](Goodreads) (built into Aleph since 1.3.0)
+- [Goodreads cookie extension](Goodreads-Cookie-Extension)
+
 ## With other plugins
 - [Sync two e-readers](Sync-Two-E-Readers)
-- [Goodreads](Goodreads)
-- [Goodreads cookie extension](Goodreads-Cookie-Extension)
 
 ## Screenshots
 
 <table>
 
+  <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-insights.png" alt="Insights" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-library.png" alt="Library page" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-decor.png" alt="Decor" width="240"></td></tr>
+
+  <tr><td align="center">Insights</td><td align="center">Library page</td><td align="center">Decor</td></tr>
+  <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/reading-bingo.png" alt="Reading bingo" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/xray-name-card.png" alt="X-Ray name card" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/send-to-goodreads.png" alt="Send to Goodreads" width="240"></td></tr>
+
+  <tr><td align="center">Reading bingo</td><td align="center">X-Ray name card</td><td align="center">Send to Goodreads</td></tr>
   <tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home.png" alt="Home" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-details.png" alt="Book details" width="240"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/series.png" alt="Series" width="240"></td></tr>
 
   <tr><td align="center">Home</td><td align="center">Book details</td><td align="center">Series</td></tr>
@@ -55,7 +65,7 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 More on the [[Screenshots]] page and the [repository page](https://github.com/lara-2-ko/aleph.koplugin#screenshots).
 
 ## Languages
-- [Languages](Languages): English, Brazilian Portuguese and Spanish
+- [Languages](Languages): English, Brazilian Portuguese, Spanish, French and Italian
 
 ## Compatibility
 - Tested with KOReader 2026.07.1 on Kindle Paperwhite and Kindle Colorsoft. Other devices should work but are unverified.
