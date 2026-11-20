@@ -13,12 +13,19 @@
 | Bookmark colour list doesn't appear | Check **Settings → Reader → Choose a colour when bookmarking**. |
 | Page turner battery missing | See [Book margins and page turner battery](Book-Margins-and-Page-Turner-Battery#not-showing). |
 | Goodreads sign-in fails | See [Goodreads cookie extension](Goodreads-Cookie-Extension#troubleshooting). |
+| "Goodreads is now part of Aleph" at every start | advokatb's Goodreads plugin is still on. Let Aleph turn it off, or turn it off in Plugin management, and restart. See [Goodreads](Goodreads#coming-from-advokatbs-plugin). |
+| A book didn't update on Goodreads | Check **Settings → Library → Goodreads sign-in** says Signed in, and **Waiting to send**. Goodreads' answers are in `crash.log` (lines with `Aleph:` and `Goodreads`). |
+| The keyboard doesn't come up to type | KOReader hides the on-screen keyboard when it thinks a keyboard is attached (a device with keys, or some Bluetooth page turners). Tap the text field: in Aleph that always brings it up. For KOReader's own fields, turn on **KOReader Settings → Keyboard → Show virtual keyboard** (shown only when KOReader thinks a keyboard is attached). |
+| The device slows down or freezes after a while on Home | Usually low memory. Aleph frees memory and holds back covers and other background work when memory is low; the `Aleph: … device has … MB left` lines in `crash.log` show it. Many plugins at once, or a large cover grid in the file browser underneath, use memory too. |
+| A Calibre collection comes back after deleting it | It comes from Calibre's #collections column. Change it in Calibre and send the books again, or turn off **Settings → Library → Collections from Calibre**. |
 | Screen freezes while FileSync is running | FileSync's server can hang on its own; this is not Aleph. Stop FileSync when not using it. |
 
 ## Logs
 KOReader writes its log to **`crash.log`** in the KOReader folder.
 
 - Problems Aleph catches are written there as lines starting with **`Aleph:`**, naming the file and line, for example `Aleph: aleph_reader_sheet.lua:147 failed: …`. Each one is written once per session.
+- **Memory:** each time a Home page is built, a book opens or closes, every 10 minutes while reading, and around sleep, a line says how much memory the device has left and how much KOReader uses (`Aleph: Home page 2 built, device has 330 MB left, KOReader uses 150 MB, of which Lua 70 MB`). Each background job gets a line too (`Aleph: background job started: covers (3) - 300 MB left`).
+- **KOReader kept busy:** if something keeps waking KOReader many times a second, one line names it (`Aleph: KOReader wakes 16 times a second: …`). That is usually another plugin, such as a page turner's event server, and costs little.
 - **For a problem when opening a book:**
   1. Turn on **Settings → About → Troubleshooting log**.
   2. Open the book again.
