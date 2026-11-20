@@ -1,13 +1,44 @@
 # Goodreads
 
-Aleph works with Goodreads in four ways.
+**Since 1.3.0, Goodreads is built into Aleph.** You no longer need the Goodreads plugin by advokatb. Aleph uses its code (MIT licence) and its files, so if you used that plugin, your sign-in, settings and book links carry over as they are.
 
-- **Import from Goodreads** works on its own.
-- **Send to Goodreads**, **Track in the background** and **Goodreads sign-in** need the **Goodreads plugin by advokatb** (0.5.0) installed in KOReader. Their rows appear only when it is installed.
+Everything is under **Menu → Settings → Library**, on its second page.
 
-All of them are under **Menu → Settings → Library**.
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-goodreads.png" alt="Settings → Library → Goodreads" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/send-to-goodreads.png" alt="Send to Goodreads" width="280"></td></tr><tr><td align="center">Settings → Library → Goodreads</td><td align="center">Send to Goodreads</td></tr></table>
 
-<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-library.png" alt="Settings → Library, Goodreads rows" width="300">
+## Coming from advokatb's plugin
+If that plugin is still on, Aleph shows **"Goodreads is now part of Aleph"** at startup and offers to **turn it off** (it stops after a restart). While it is on, Aleph sends nothing to Goodreads itself, so nothing is sent twice. Its row in Settings says so too.
+
+## Signing in
+**Settings → Library → Goodreads sign-in** shows **Signed in** or **Not signed in** under it. To sign in, or when the sign-in expires, send it from your computer's browser with the **[Goodreads cookie extension](Goodreads-Cookie-Extension)**.
+
+## Keeping Goodreads up to date
+Turn on **Keep Goodreads up to date**. Aleph then sends, in the background, so reading never waits:
+
+- **Currently reading** when you start a book;
+- **your progress** (the percentage) at most once a minute, and when the book closes;
+- **Read** with the day you finished and your stars, when you finish;
+- **status changes** from a book's page, Home or KOReader: Reading → Currently reading, On hold → Did not finish (if your account has that shelf), Unread → Want to read (only for a book Goodreads doesn't have yet);
+- **stars changed** on a Read book.
+
+**A book is never marked Read twice.** Aleph asks Goodreads first, every time: a book that is already Read there only gets its stars, never a second shelving or date. Nothing moves a book off Read by itself.
+
+| Option | What it does | Default |
+|---|---|---|
+| **Keep Goodreads up to date** | Sends the above in the background. Off: only **Send to Goodreads** from a book's page | On |
+| **Track every book** | Every book linked to Goodreads is sent. Off: only books you track one by one, from the reader menu's **Goodreads** button | Off |
+| **Send the percentage** | Progress while reading | On |
+| **Send the stars** | With Read, and when they change on a Read book | On |
+
+**Which book is it?** A book is linked on opening by the Goodreads ID Calibre wrote in it, or by its ISBN. If Goodreads won't take a book under that ID, Aleph searches by title and author and links the right one.
+
+**Offline:** changes wait and are sent when Goodreads can be reached. Aleph never turns Wi-Fi on for it. **Waiting to send** shows what is waiting, sends it now, or drops what failed five times.
+
+## From the reader
+The reader menu's **Goodreads** button shows the book on Goodreads, **Send progress now**, and **Track this book** / **Stop tracking this book**.
+
+## Send to Goodreads
+On a book's page: **⋯ → Send to Goodreads**. The book doesn't need to be open. A confirmation shows the Goodreads book and what will be sent (status, date read, stars) before anything is sent; **Not this book? Choose another…** searches Goodreads.
 
 ## Import from Goodreads
 This brings your Goodreads statuses, finished dates and ratings into Aleph. Nothing is sent anywhere.
@@ -32,36 +63,5 @@ If a book is Finished both here and on Goodreads but on different days, this dev
 1. On the import summary, tap **Choose finished dates**.
 2. Each book is listed with both days. For each one (or **all at once**), keep **this device's** day or take **Goodreads'**.
 
-## Send to Goodreads
-On a book's page: **⋯ → Send to Goodreads**. The book doesn't need to be open.
-
-It sends:
-
-- **The status:**
-  - Finished → Read;
-  - Reading → Currently reading;
-  - Unread → Want to read;
-  - On hold → Did not finish, if your account has that shelf.
-- **For a finished book,** its **rating** and the **day you finished it**.
-
-The first time, Aleph finds the book on Goodreads by the ID or ISBN in the EPUB, or offers search results to choose from. A confirmation shows the Goodreads book and what will be sent before anything is sent.
-
-<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-more-menu.png" alt="⋯ → Send to Goodreads" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/send-to-goodreads.png" alt="The confirmation" width="280"></td></tr><tr><td align="center">⋯ → Send to Goodreads</td><td align="center">The confirmation</td></tr></table>
-
-The reader menu also has a **Goodreads** button, which sends your reading progress.
-
-## Track in the background
-The Goodreads plugin updates Goodreads as you read, and the reader waits for goodreads.com each time. That is a second or two normally, but up to **45 seconds** on Wi-Fi with no internet.
-
-Turn on **Settings → Library → Track in the background** (it is off by default). Aleph then makes the plugin's automatic updates for the open book **in a background process**, so turning a page or closing a book never waits.
-
-- **What is sent:** Currently reading when a book is started, the percentage at most once a minute, and Read at the end.
-- **After a failure,** the next try waits 5 minutes, then 10, up to 30.
-- **Which books are tracked,** and whether percentages are sent, stay the plugin's own settings.
-- **The plugin's files** are not changed.
-- **If the plugin's version isn't recognised,** it is left to track its own way and the row says so.
-
-## Goodreads sign-in
-When the plugin's Goodreads session expires, renew it from your computer's browser instead of pasting cookies by hand.
-
-<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/goodreads-sign-in.png" alt="The Goodreads sign-in screen" width="300"> See **[Goodreads cookie extension](Goodreads-Cookie-Extension)**.
+## If something goes wrong
+Aleph writes Goodreads' answers to `crash.log` (lines starting with `Aleph:`), so a book that wasn't updated can be traced. See [Troubleshooting](Troubleshooting).
