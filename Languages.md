@@ -9,6 +9,7 @@ Aleph is translated into:
 - **Spanish** (every kind of Spanish uses it)
 - **French** (new in 1.3.0; French from Canada, Belgium or Switzerland uses it too)
 - **Italian** (new in 1.3.0)
+- **Russian** (new in 1.4.0)
 
 Dates (month and day names) follow the language too. Where KOReader already has a translation of a word, Aleph uses KOReader's, so the two read alike.
 
