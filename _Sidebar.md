@@ -13,6 +13,7 @@
 - [Night profile](Night-Profile)
 - [Owner information](Owner-Information)
 - [Library and sorting](Library-and-Sorting)
+- [Calibre-Web in the Library](Calibre-Web)
 - [Search](Search)
 - [Coloured bookmarks](Coloured-Bookmarks)
 - [X-Ray](X-Ray)
