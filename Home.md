@@ -2,6 +2,8 @@
 
 Aleph is a KOReader plugin that turns your e-reader into a library home: a dashboard of your books, series in reading order, authors, bookmarks, highlights and more.
 
+**New in 1.4.0:** [Calibre-Web in the Library](Calibre-Web) (browse, filter, download several books, update changed ones), [Aleph's own sync](Sync-Two-E-Readers#aleph-s-own-sync-dropbox) through Dropbox for statistics, goals and highlights with a **Sync status** screen, book pages with **Book N**, **Next: Book N** and the time left, new statuses **Rereading** and **Skimmed**, new [widgets](Home-Screen-and-Widgets#new-in-140), an [Olympus](Home-Screen-and-Widgets#new-in-140) game on Home, Aleph in [Russian](Languages), and many safety fixes. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.4.0).
+
 **New in 1.3.0:** [Goodreads built in](Goodreads), fourteen new [widgets](Home-Screen-and-Widgets#new-in-130) (Goals, Reading DNA, Reading bingo, Weather, Hours read, Time read, Books and pages and more), a richer [X-Ray](X-Ray) name card, [Collections from Calibre](Library-and-Sorting#collections) with rename and delete, [fonts for Home](Home-Screen-and-Widgets#font), Aleph in [French and Italian](Languages), and a lighter, steadier Aleph on low-memory devices. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.3.0).
 
 **New in 1.2.7:** [Kindle-style search](Search), Aleph in [Brazilian Portuguese and Spanish](Languages), Settings that fit at any interface size, and ready-made [wallpapers](Wallpaper#ready-made-wallpapers).
@@ -35,6 +37,7 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 - [Buttons and gestures](Buttons-and-Gestures)
 
 ## Goodreads
+- [Calibre-Web](Calibre-Web) (new in 1.4.0)
 - [Goodreads](Goodreads) (built into Aleph since 1.3.0)
 - [Goodreads cookie extension](Goodreads-Cookie-Extension)
 
