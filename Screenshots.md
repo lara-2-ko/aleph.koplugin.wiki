@@ -1,5 +1,105 @@
 What each part of Aleph looks like.
 
+## New in 1.4.0
+
+### Home and Library pages
+
+![Home](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-reader.png)
+
+![home-library](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-library-1-4.png)
+
+### Calibre-Web library
+
+![Calibre-Web library](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-library.png)
+
+### A Calibre-Web book page
+
+![A Calibre-Web book page](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-book-page.png)
+
+### Sort and filter, Calibre-Web
+
+![Sort and filter, Calibre-Web](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-sort-filter.png)
+
+### On this device filter
+
+![On this device filter](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-on-this-device.png)
+
+### Choosing several books
+
+![Choosing several books](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/multi-select.png)
+
+### Download several books
+
+![Download several books](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/multi-select-actions.png)
+
+### Settings, Library: series and grid
+
+![Settings, Library: series and grid](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-library-series.png)
+
+### Settings, Library: Calibre-Web
+
+![Settings, Library: Calibre-Web](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-library-calibre-web.png)
+
+### Aleph sync menu
+
+![Aleph sync menu](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/aleph-sync-menu.png)
+
+### Aleph menu
+
+![Aleph menu](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/aleph-menu.png)
+
+### Home pages
+
+![Home pages](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/edit-home-pages.png)
+
+### Book page, series
+
+![Book page, series](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-page-series.png)
+
+### Next in the series
+
+![Next in the series](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-page-next-in-series.png)
+
+### Book page
+
+![Book page](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-page-details.png)
+
+### Rereading and Skimmed
+
+![Rereading and Skimmed](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/reading-status.png)
+
+### About, Check for updates, Troubleshooting log
+
+![About, Check for updates, Troubleshooting log](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/about-troubleshooting.png)
+
+### X-Ray settings
+
+![X-Ray settings](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/xray-settings.png)
+
+### Reader settings
+
+![Reader settings](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/reader-settings.png)
+
+### Highlight menu buttons
+
+![Highlight menu buttons](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/highlight-menu-buttons.png)
+
+### Highlight menu colours
+
+![Highlight menu colours](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/highlight-menu-colours.png)
+
+### Controls tab
+
+![Controls tab](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/controls-tab.png)
+
+### New button
+
+![New button](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/new-button.png)
+
+### Author portraits
+
+![Author portraits](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/author-portraits.png)
+
 ## New in 1.3.0
 
 ### Home
