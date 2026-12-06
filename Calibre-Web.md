@@ -1,0 +1,50 @@
+# Calibre-Web in the Library
+
+*New in 1.4.0.* Aleph can show your own **Calibre-Web** (or Calibre's content server) next to the books on your e-reader, and download from it.
+
+![Calibre-Web in the Library](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-library.png)
+
+## Set it up
+
+1. **Settings → Library → Calibre-Web.** Set **Server** to Calibre-Web or Calibre, then enter the **Server address** (for example `http://192.168.1.10:8083`; Aleph adds `/opds`), your **Username** and **Password**, and the **Download folder** (your first library folder unless you choose another). **Check the server's certificate** stays on unless your server uses a certificate of its own that you trust.
+2. In the Library, open **Sort and filter**. The top switch now has **This device** and **Calibre-Web**. You can also reach it from **Go to → Calibre-Web** in Aleph's menu, or with the **Calibre-Web** widget (Customize Home → Add widget → Library).
+
+Until a server is set, none of these appear. Aleph asks the server for nothing until you open Calibre-Web, and only while Wi-Fi is on.
+
+![Settings, Library, Calibre-Web](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-library-calibre-web.png)
+
+## Browse
+
+Calibre-Web's books look like yours: covers in the grid or rows in the list. Sort by title, author, series, added, read or progress; filter by reading status, genre (Calibre's tags), format, and with the extra filters language, pages and release year. Search looks through them too.
+
+![Sort and filter with Calibre-Web chosen](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-sort-filter.png)
+
+**On this device** (in the sheet) shows all books, only those you have, only those you don't, or only those with an update.
+
+![On this device filter](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-on-this-device.png)
+
+The first time, the whole catalogue is read in the background (a moment for a large library) and kept on the device, so afterwards the books show at once. Aleph checks for new books at most every ten minutes and fetches only those. **Check Calibre-Web now** reads everything again, and so does a weekly refresh. Offline, the books read last time still show, those not on the device greyed.
+
+## A book's page
+
+![A Calibre-Web book page](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/calibre-web-book-page.png)
+
+The page is laid out like Aleph's own: cover, series, title, authors, Calibre's rating, the year (or the date it was added), the description, genres, and the shelves **Similar books** and **More by** the author. **Download** saves the book (EPUB first, or another format) and the Library picks it up. A book you already have shows **Read** or **Resume**. If Calibre changed it after it reached the device, the page says so and **Update** replaces the file, keeping your place, highlights and notes.
+
+## Download several at once
+
+Hold a book, tap more, then **… → Download**; or choose **Choose books to download** in Sort and filter. Up to 50 are downloaded one after another, and a tap on "Downloading…" stops.
+
+![Download several books](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/multi-select-actions.png)
+
+**Update all** in the sheet updates every book Calibre changed, one after another, keeping places, highlights and notes.
+
+## Safety
+
+Aleph will not overwrite a book on your device with a different one: a download replaces a file only when it is the same book (same Calibre ID, or the same title and the same authors). If you see "Already on this device", the book was found by title and author.
+
+## BookOrbit as the library (experimental)
+
+Set **Server** to **BookOrbit** and enter an OPDS username and password made in BookOrbit (the address alone gets `/api/v1/opds`). You can browse, search, see covers and download. Reading progress and highlights are not synced with BookOrbit, there is no **Update**, and audiobooks are not listed. **This has not yet been tried against a real BookOrbit server**, so please report what you find.
+
+The password is kept as typed in KOReader's settings.
