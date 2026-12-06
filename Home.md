@@ -68,7 +68,7 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 More on the [[Screenshots]] page and the [repository page](https://github.com/lara-2-ko/aleph.koplugin#screenshots).
 
 ## Languages
-- [Languages](Languages): English, Brazilian Portuguese, Spanish, French and Italian
+- [Languages](Languages): English, Brazilian Portuguese, Spanish, French, Italian and Russian
 
 ## Compatibility
 - Tested with KOReader 2026.07.1 on Kindle Paperwhite and Kindle Colorsoft. Other devices should work but are unverified.
