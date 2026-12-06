@@ -1,6 +1,6 @@
 # Sync two e-readers
 
-There are two ways. Aleph's own **Dropbox sync** (below) needs no other plugin. Or use the **Syncery** plugin, plus either **KOSyncthing+** or Syncery's own cloud sync. With those, one tap syncs your reading positions and files between two e-readers.
+There are two ways. Aleph's own Dropbox sync (below) needs no other plugin. Or use the **Syncery** plugin, plus either **KOSyncthing+** or Syncery's own cloud sync. With those, one tap syncs your reading positions and files between two e-readers.
 
 ## What you need
 - **Syncthing:** KOSyncthing+ and Syncery on both e-readers, with Syncthing set up between them.
@@ -76,6 +76,6 @@ The four reading goals (the annual one in Settings → Profile; daily, weekly an
 
 KOReader can keep its reading statistics in Dropbox too: **Reading statistics → Settings → Cloud sync**, then choose the same Dropbox account on both e-readers. Aleph then syncs them on its own, a few seconds after you close a book and when Wi-Fi comes on (never while a book is open, at most every 15 minutes), and **Sync** syncs them at once.
 
-Once a day Aleph keeps a copy of the statistics from before, `statistics.sqlite3.aleph-backup`, in KOReader's settings folder. Versions 1.3.43 to 1.3.49 also put copies of one book together and wrongly joined some different books; from 1.3.50 Aleph offers to put the statistics back from that copy (with the reading done since), on each e-reader: **Tools → Aleph sync (Dropbox) → Put reading statistics back**. Until then the statistics are not synced on that e-reader.
+Once a day Aleph keeps a copy of the statistics from before, `statistics.sqlite3.aleph-backup`, in KOReader's settings folder.
 
 A book that the other e-reader is reading and that is not on this one shows in Continue reading too; tap it to open its Calibre-Web page and download it.
