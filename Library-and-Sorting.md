@@ -35,6 +35,10 @@ These are off by default, because Aleph has to open every book once to read its 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/filter-pages.png" alt="Pages filter" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/filter-released.png" alt="Released filter" width="280"></td></tr><tr><td align="center">Pages filter</td><td align="center">Released filter</td></tr></table>
 
+## Calibre-Web
+
+The Library can also show your Calibre-Web books: **Sort and filter → Library → Calibre-Web**. See [Calibre-Web in the Library](Calibre-Web).
+
 ## Collections
 **Filter by collection** in Sort and filter, or open **Collections** from Home's Library page.
 
