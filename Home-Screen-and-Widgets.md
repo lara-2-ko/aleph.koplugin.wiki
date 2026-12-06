@@ -23,6 +23,16 @@ Each screen orientation and column count keeps its own layout.
 | Device | Light, Quick settings, On device, Clock, **Weather** |
 | Decor | Silverfish, reading companions, Chapter line, Gathering dust, Tree rings, Pages turned, Glyph of the day, Analog clock, **[Literary clock](Literary-Clock)**, Moon phase |
 
+## New in 1.4.0
+
+- **Pages.** In **Customize Home**, **Pages** lists Home's pages with how many widgets each has. Tap one to go to it, use its arrows to change the order, and **Rename** or **Reset** the page (or **Reset all pages**).
+
+![Home pages](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/edit-home-pages.png)
+
+- **Sync status** (Device): when Aleph sync last worked, with **Sync now**. The full screen is **Tools → Aleph sync (Dropbox) → Sync status**.
+- **Calibre-Web** (Library): opens your Calibre-Web books; it shows only when a server is set. See [Calibre-Web](Calibre-Web).
+- **Book pages** show **Book N** and **Next: Book N** for a series, and the time left and the day you would finish.
+
 ## New in 1.3.0
 
 ### Goals
