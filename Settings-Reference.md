@@ -43,6 +43,9 @@ Open **Aleph → Menu → Settings**. Pages too tall for the screen are split in
 | Menu → Owner information | Your name, email and phone, shown to whoever finds a lost device | Not set |
 | Help → About → Legal notices | Version, attribution and licensing information | Always available |
 | Widget actions | Quick settings buttons (up to five) and what a tap on each widget opens | Wi-Fi, Light, Night, Rotate, Sync |
+| Library → Calibre-Web | Server (Calibre-Web, Calibre or BookOrbit), address, username, password, download folder, certificate check; see [Calibre-Web](Calibre-Web) | Not set (hidden) |
+| Library → Show series in the library | Books show their series instead of their title in the library | Off |
+| Library → Titles under covers | Title and details under each cover in the grid | On |
 | Library → Covers | Whole, Fill or Stretch | Whole |
 | Library → Extra filters | Language, Pages and Released in Sort and filter | Off |
 | Library → Import from Goodreads | Statuses, finished dates and ratings from a Goodreads export | — |
