@@ -1,6 +1,6 @@
 # Sync two e-readers
 
-There are two ways. Aleph's own **Dropbox sync **(below) needs no other plugin. Or use the **Syncery** plugin, plus either **KOSyncthing+** or Syncery's own cloud sync. With those, one tap syncs your reading positions and files between two e-readers.
+There are two ways. Aleph's own **Dropbox sync** (below) needs no other plugin. Or use the **Syncery** plugin, plus either **KOSyncthing+** or Syncery's own cloud sync. With those, one tap syncs your reading positions and files between two e-readers.
 
 ## What you need
 - **Syncthing:** KOSyncthing+ and Syncery on both e-readers, with Syncthing set up between them.
