@@ -14,7 +14,7 @@ It looks long, but you only do it **once**. Most of it happens on a computer, in
 - A **computer** (Windows, Mac or Linux) with a web browser.
 - Your **e-readers** with KOReader and Aleph, connected to Wi-Fi.
 - A **USB cable** for your e-reader (recommended: it saves you typing very long codes on the e-reader's keyboard).
-- A text file open on your computer (Notepad on Windows, TextEdit on Mac) to paste the codes into as you go.
+- A blank note on your computer (Notepad on Windows, TextEdit on Mac) to keep the codes in as you go. It is only your notepad: it never goes on the e-reader, and you don't need to save it anywhere special.
 
 ## Overview
 
@@ -132,6 +132,8 @@ There are two ways. **Way A** is the easiest: KOReader makes the entry, and you 
 
 ### Way A: with the USB cable (recommended)
 
+You don't move or copy any file to the e-reader. KOReader makes a file called `cloudstorage.lua`, and you open it straight from the e-reader's drive, change two lines and save it where it is.
+
 **On the e-reader:**
 
 1. Open KOReader's menu → **Tools** → **Aleph sync (Dropbox)** → **Dropbox folder: no folder chosen**. (On some KOReader versions, Aleph sync is under **Tools → More tools**.)
@@ -147,7 +149,7 @@ There are two ways. **Way A** is the easiest: KOReader makes the entry, and you 
 **On the computer:**
 
 6. Connect the e-reader with the USB cable. It appears as a drive.
-7. Open the folder **koreader → settings** and find the file **cloudstorage.lua**. (On a Kindle: `koreader/settings/cloudstorage.lua`. On a Kobo: `.adds/koreader/settings/cloudstorage.lua`.)
+7. On the e-reader's drive (not on your computer), open the folder **koreader → settings** and find the file **cloudstorage.lua**. (On a Kindle: `koreader/settings/cloudstorage.lua`. On a Kobo: `.adds/koreader/settings/cloudstorage.lua`.)
 8. Open it with **Notepad** (Windows: right-click → Open with → Notepad) or **TextEdit** (Mac). Not Word.
 9. You will see something like:
 
@@ -171,7 +173,7 @@ There are two ways. **Way A** is the easiest: KOReader makes the entry, and you 
     - in `["password"]`, the `x` with your **refresh token**.
 
     It should look like `["address"] = "a1b2c3d4e5f6g7h:z9y8x7w6v5u4t3s",` and `["password"] = "Xy12AbCdEf…",`.
-11. Save the file and close the editor. **Eject** the e-reader safely, unplug it, and start KOReader again.
+11. Press **Save** (Ctrl+S on Windows, Cmd+S on Mac): it saves straight back onto the e-reader. Don't use *Save as*, and don't save a copy on your computer. Close the editor. **Eject** the e-reader safely, unplug it, and start KOReader again.
 
 ### Way B: typing on the e-reader
 
