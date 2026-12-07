@@ -212,7 +212,7 @@ After that, everything is automatic: Aleph syncs when Wi-Fi comes on, when Home 
 
 ## Optional: reading statistics
 
-To share KOReader's reading statistics between the two e-readers too: on each e-reader, open **Tools → Reading statistics → Settings → Cloud sync**, and choose the same **Dropbox** entry and a folder (Aleph's folder is fine). Aleph then keeps them in sync by itself.
+To share KOReader's reading statistics between the two e-readers too: on each e-reader, make sure **Reading statistics → Settings → Enabled** is ticked, then open **Tools → Reading statistics → Settings → Cloud sync**, and choose the same **Dropbox** entry and a folder (Aleph's folder is fine). Aleph then keeps them in sync by itself. If **Cloud sync** is greyed out, see Troubleshooting below.
 
 ---
 
@@ -226,6 +226,16 @@ Check, in this order:
 4. The codes have no extra spaces, no `< >` brackets, and the refresh token has no quotation marks of its own inside the `"…"`.
 5. The third field is `APP_KEY:APP_SECRET`, with the key first, then a colon, then the secret.
 6. You did not use a token that starts with `sl.` (that is the short-lived one; use the `refresh_token`).
+
+**"Cloud sync: not set" is greyed out in Reading statistics, so it cannot be tapped.**
+This has nothing to do with how much you have read: KOReader only lets you choose it when two things are on.
+1. **Reading statistics are on:** in **Tools → Reading statistics → Settings**, scroll to the top and tick **Enabled**. While it is off, KOReader records no reading time at all.
+2. **The Cloud storage plugin is on:** **Tools → More tools → Plugin management**, tick **Cloud storage**, then restart KOReader.
+
+Then tap **Cloud sync**, choose your **Dropbox** entry and a folder (Aleph's folder is fine). Do the same on the other e-reader.
+
+**Aleph sync says "no folder chosen" or Sync is off.**
+Aleph's own sync is set separately from the reading statistics: **Tools → Aleph sync (Dropbox) → Dropbox folder**, choose the folder (step 7), then **Send every book's state now** once on each e-reader (step 8).
 
 **My codes went back to `x` after editing `cloudstorage.lua`.**
 KOReader was still running and saved over the file when it closed. Exit KOReader *before* connecting USB, then edit the file again.
