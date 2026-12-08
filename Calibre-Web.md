@@ -39,9 +39,34 @@ Hold a book, tap more, then **… → Download**; or choose **Choose books to do
 
 **Update all** in the sheet updates every book Calibre changed, one after another, keeping places, highlights and notes.
 
+## Tools for problems
+
+Both are in KOReader's **Tools → More tools**:
+
+- **Find duplicate books** lists books you have more than once (also copies with the same Calibre or Goodreads id) and lets you move the extra copies to the trash. You choose which copy to keep.
+- **Fix wrongly updated books** finds files that hold a different book than their name says, and offers to download the right file from Calibre-Web over each. Open Calibre-Web in the Library once before running it, so Aleph has the catalogue.
+
+## With two e-readers
+
+With [Aleph sync](Sync-Two-E-Readers) on, a book you are reading on the other e-reader shows in **Continue reading** even when it isn't on this one; tap it to open its Calibre-Web page and download it.
+
 ## Safety
 
 Aleph will not overwrite a book on your device with a different one: a download replaces a file only when it is the same book (same Calibre ID, or the same title and the same authors). If you see "Already on this device", the book was found by title and author.
+
+## If something goes wrong
+
+| Message | What to do |
+|---|---|
+| Turn on Wi-Fi to browse Calibre-Web | Aleph only asks the server while Wi-Fi is already on. |
+| Calibre-Web could not be reached | Check the address and port, and that the server is running and on the same network. |
+| The connection was dropped | The address may start with `https://` while the server uses `http://`, or the port is wrong (Calibre-Web: 8083). |
+| Calibre-Web did not accept the username or password | Check them in Settings → Library → Calibre-Web. |
+| No catalogue was found at this address | The address is not a Calibre-Web or Calibre content server. |
+| The server's certificate was not accepted | Check the date on the e-reader. For a server with a certificate of its own, see **Check the server's certificate** above. |
+| Not enough memory free to read Calibre-Web now | Close the book or restart KOReader, then try again. |
+
+If a problem stays, open an [issue](https://github.com/lara-2-ko/aleph.koplugin/issues) with your `crash.log` (see [Troubleshooting](Troubleshooting)); Aleph's lines start with "Aleph:".
 
 ## BookOrbit as the library (experimental)
 
