@@ -8,11 +8,13 @@
 
 **Using Aleph**
 - [Home screen and widgets](Home-Screen-and-Widgets)
+- [Battery widget](Battery-Widget)
 - [Literary clock](Literary-Clock)
 - [Wallpaper](Wallpaper)
 - [Night profile](Night-Profile)
 - [Owner information](Owner-Information)
 - [Library and sorting](Library-and-Sorting)
+- [Calibre-Web](Calibre-Web)
 - [Search](Search)
 - [Coloured bookmarks](Coloured-Bookmarks)
 - [X-Ray](X-Ray)
