@@ -6,8 +6,13 @@
 
 ## Set it up
 
-1. **Settings → Library → Calibre-Web.** Set **Server** to Calibre-Web or Calibre, then enter the **Server address** (for example `http://192.168.1.10:8083`; Aleph adds `/opds`), your **Username** and **Password**, and the **Download folder** (your first library folder unless you choose another). **Check the server's certificate** stays on unless your server uses a certificate of its own that you trust.
-2. In the Library, open **Sort and filter**. The top switch now has **This device** and **Calibre-Web**. You can also reach it from **Go to → Calibre-Web** in Aleph's menu, or with the **Calibre-Web** widget (Customize Home → Add widget → Library).
+1. In Aleph, open **Settings → Library → Calibre-Web / BookOrbit**.
+2. Under **Calibre-Web or Calibre**, fill in:
+   - **Server address**: the address you open Calibre-Web at in a browser, with its port, for example `http://192.168.1.20:8083`. Use `http://` unless your server really uses `https://`. Calibre-Web's usual port is **8083**; Calibre's content server usually uses **8080**.
+   - **Username** and **Password**: your Calibre-Web login. The password is kept as typed in KOReader's settings file on the e-reader.
+   - **Download folder**: where new books are saved. Choose a folder Aleph's library already scans (Settings → Library → Library folders), so downloaded books show up straight away.
+3. With an `https://` address, **Check the server's certificate** is on. Leave it on. Turn it off only if your own server uses a certificate it made itself, and only on a network you trust.
+4. In the Library, open **Sort and filter**. The top switch now has **This device** and **Calibre-Web**. You can also reach it from **Go to → Calibre-Web** in Aleph's menu, or with the **Calibre-Web** widget (Customize Home → Add widget → Library).
 
 Until a server is set, none of these appear. Aleph asks the server for nothing until you open Calibre-Web, and only while Wi-Fi is on.
 
