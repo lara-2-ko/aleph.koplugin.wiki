@@ -11,8 +11,10 @@ You need:
 
 Download it from the [Releases page](https://github.com/lara-2-ko/aleph.koplugin/releases).
 
+**Aleph 1.4.10 and newer need extension 1.1.0.** Aleph refuses 1.0.x and says to update it: remove the old one from the browser and install 1.1.0 as below.
+
 ## Install: Chrome, Edge, Brave, Vivaldi
-1. Download `aleph-goodreads-cookie-1.0.4-chrome.zip` and unzip it somewhere it can stay. The browser loads it from there.
+1. Download `aleph-goodreads-cookie-1.1.0-chrome.zip` and unzip it somewhere it can stay. The browser loads it from there.
 2. Open `chrome://extensions` (in Edge: `edge://extensions`).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and choose the **aleph-goodreads-cookie** folder (the one with `manifest.json` inside).
@@ -21,7 +23,7 @@ Download it from the [Releases page](https://github.com/lara-2-ko/aleph.koplugin
 The browser may mention an unknown key, `browser_specific_settings`. It is for Firefox; ignore it.
 
 ## Install: Firefox (140 or newer)
-- **If the release has a signed `.xpi`:** download it, then drag it onto a Firefox window (or open it from the Downloads list). Click **Add**.
+- **If the release has a signed `.xpi`** (`aleph-goodreads-cookie-1.1.0.xpi`; the 1.5.0 release has it): download it, then drag it onto a Firefox window (or open it from the Downloads list). Click **Add**.
 - **Otherwise:** you can try it for one session. Go to `about:debugging#/runtime/this-firefox` → **Load Temporary Add-on…** and choose `manifest.json` from the unzipped Firefox zip. It is gone when Firefox restarts.
 
 ## Using it
@@ -37,7 +39,7 @@ The browser may mention an unknown key, `browser_specific_settings`. It is for F
 - The extension reads only the cookies your browser keeps for `www.goodreads.com`, and sends them only to the address you type.
 - The e-reader listens only while that screen is open: for at most **10 minutes**, until a cookie arrives, or until **five wrong codes**.
 - On a Kindle, the screen opens the firewall for port 8769 and closes it again.
-- The cookies cross your local network **without encryption**, so use it at home or on another network you trust.
+- Since 1.1.0 the cookies cross your local network **encrypted with the four-digit code**, so someone else on the Wi-Fi cannot read them. Keep the code to yourself, and still prefer your home or another network you trust.
 - The extension remembers only the last address you used.
 
 ## Troubleshooting

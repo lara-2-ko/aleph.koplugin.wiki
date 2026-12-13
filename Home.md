@@ -2,6 +2,8 @@
 
 Aleph is a KOReader plugin that turns your e-reader into a library home: a dashboard of your books, series in reading order, authors, bookmarks, highlights and more.
 
+**New in 1.5.0:** [WebDAV](WebDAV) for sync and as a library, [Connect Dropbox from your phone](Connect-Dropbox), your [Kindle's own books](Library-and-Sorting#kindle-and-webdav-new-in-150) in the Library, [Move widgets freely](Home-Screen-and-Widgets#new-in-150), the [Picture and Battery widgets](Home-Screen-and-Widgets#picture-widget), [Year in books](Year-in-Books), [Hidden books](Library-and-Sorting#hiding-a-book-new-in-150), and the [Goodreads cookie extension 1.1.0](Goodreads-Cookie-Extension). See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.5.0).
+
 **New in 1.4.0:** [Calibre-Web in the Library](Calibre-Web) (browse, filter, download several books, update changed ones), [Aleph's own sync](Sync-Two-E-Readers#aleph-s-own-sync-dropbox) through Dropbox for statistics, goals and highlights with a **Sync status** screen, book pages with **Book N**, **Next: Book N** and the time left, new statuses **Rereading** and **Skimmed**, new [widgets](Home-Screen-and-Widgets#new-in-140), Aleph in [Russian](Languages). See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.4.0).
 
 **New in 1.3.0:** [Goodreads built in](Goodreads), fourteen new [widgets](Home-Screen-and-Widgets#new-in-130) (Goals, Reading DNA, Reading bingo, Weather, Hours read, Time read, Books and pages and more), a richer [X-Ray](X-Ray) name card, [Collections from Calibre](Library-and-Sorting#collections) with rename and delete, [fonts for Home](Home-Screen-and-Widgets#font), Aleph in [French and Italian](Languages), and a lighter, steadier Aleph on low-memory devices. See the [release notes](https://github.com/lara-2-ko/aleph.koplugin/releases/tag/v1.3.0).
@@ -30,6 +32,8 @@ Aleph is a KOReader plugin that turns your e-reader into a library home: a dashb
 
 ## Library and reading
 - [Library and sorting](Library-and-Sorting)
+- [Year in books](Year-in-Books) (new in 1.5.0)
+- [WebDAV sync and library](WebDAV) (new in 1.5.0)
 - [Search](Search)
 - [Coloured bookmarks](Coloured-Bookmarks)
 - [X-Ray](X-Ray)

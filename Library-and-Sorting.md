@@ -39,6 +39,15 @@ These are off by default, because Aleph has to open every book once to read its 
 
 The Library can also show your Calibre-Web books: **Sort and filter → Library → Calibre-Web**. See [Calibre-Web in the Library](Calibre-Web).
 
+## Kindle and WebDAV (new in 1.5.0)
+
+**Sort and filter → Library** can also show:
+
+- **Kindle**: on a Kindle with kindle.koplugin installed, the books bought on Amazon that are on this Kindle. Tap one to open it. **Hold** a book to select it, then **…** for **Add to collection**, **Remove from this Kindle** (Aleph says what goes and asks first) and **Select all**.
+- **WebDAV**: the books in a folder on your WebDAV server. See [WebDAV sync and library](WebDAV).
+
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/sort-and-filter-sources.png" alt="Library sources" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/kindle-library.png" alt="The Kindle library" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/kindle-select-remove.png" alt="Kindle books selected" width="280"></td></tr><tr><td align="center">Library sources</td><td align="center">The Kindle library</td><td align="center">Kindle books selected</td></tr></table>
+
 ## Collections
 **Filter by collection** in Sort and filter, or open **Collections** from Home's Library page.
 
@@ -72,6 +81,16 @@ Each one asks before deleting. Reading statistics are kept either way.
 <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/book-more-menu.png" alt="A book's ⋯ menu" width="300">
 
 **Finished books stay counted.** Aleph keeps a record of every book you finish, so deleting one after reading it doesn't lower your yearly goal or remove it from Finished this year. Tap a deleted book there to see when you finished it, or to remove it from the record.
+
+## Hiding a book (new in 1.5.0)
+A book you don't want to see, but don't want to delete: on its page, **⋯ → Hide from library and Home**.
+
+- It leaves the library, every filter and search, Authors, Series, Genres, Similar books, History and Home's widgets.
+- It **still counts** where it was read: your reading goal, [Year in books](Year-in-Books), the statistics widgets, sync and Goodreads.
+- **Menu → Hidden books** (shown while some book is hidden, with how many) lists them. Open one and use **⋯ → Show in library and Home** to bring it back.
+- Only books on this e-reader can be hidden. Aleph remembers the book by its file: if you move or rename the file, the book shows again.
+
+<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/menu-hidden-books.png" alt="Menu with Hidden books" width="260">
 
 ## Covers
 **Settings → Library → Covers**:

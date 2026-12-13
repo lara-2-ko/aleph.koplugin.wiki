@@ -1,5 +1,55 @@
 # Connect Dropbox to KOReader
 
+## The easy way: from your phone (Aleph 1.4.7 and newer)
+
+Aleph has its own Dropbox app, so there are no codes to make or type. It takes a couple of minutes, with your phone and your e-reader on the same Wi-Fi.
+
+1. On the e-reader, with Wi-Fi on: open KOReader's **Tools** menu (the second of its pages) and tap **Aleph sync (Dropbox, WebDAV)**.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-1-menu.png" alt="Tools menu: Aleph sync" width="260">
+
+2. Tap **Connect Dropbox**.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/aleph-sync-menu.png" alt="The Aleph sync menu" width="260">
+
+3. The e-reader shows a **QR code** and an address. Keep this screen open: it waits for 10 minutes.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-2-qr-code.png" alt="A QR code on the e-reader" width="260">
+
+4. Scan the QR code with your phone's camera (the phone must be on the same Wi-Fi). Aleph's page **Connect Aleph to Dropbox** opens. Tap **Connect to Dropbox** and sign in to Dropbox if it asks.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-3-phone-page.png" alt="Aleph's page on the phone" width="260">
+
+5. Dropbox may show **Before you connect this app**, because Aleph's Dropbox app is still new. Tap **Continue**.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-4-dropbox-warning.png" alt="Dropbox's warning" width="260">
+
+6. Dropbox asks to let Aleph use its own folder (**Apps → Aleph for KOReader**). Tap **Allow**.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-5-allow.png" alt="Allow" width="260">
+
+7. Dropbox shows an **access code**. Copy it.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-6-code.png" alt="The access code" width="260">
+
+8. Go back to Aleph's page, paste the code and tap **Send to my e-reader**.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-7-paste-code.png" alt="Paste the code" width="260">
+
+9. The e-reader says it is connected, and the Aleph sync menu shows **Sync is on**, **Sync now**, **Sync status** and the automatic sync options.
+
+   <img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/dropbox-connect-8-connected.png" alt="Connected" width="260">
+
+Do the same on your other e-reader, with the same Dropbox account. Then tap **Send every book's state now** once on each (see [Step 8](#step-8-the-first-sync) below).
+
+Aleph's files go into **Apps → Aleph for KOReader** in your Dropbox, and nothing else in your Dropbox is visible to it. **Tools → Aleph sync → Disconnect Dropbox** signs Aleph out of Dropbox on that e-reader. Reading statistics also go through this connection when KOReader's Reading statistics has no Cloud sync of its own.
+
+Using a WebDAV server (Koofr, Nextcloud, a NAS) instead of Dropbox? See [WebDAV sync and library](WebDAV).
+
+## The other way: through KOReader's Cloud storage
+
+This is the way from before Aleph 1.4.7. It still works, and you only need it if you prefer to use a Dropbox app of your own.
+
 Aleph's sync between two e-readers (positions, highlights, notes, bookmarks, status and stars, reading goals and statistics) goes through **your own Dropbox**. Before Aleph can use it, KOReader has to be connected to your Dropbox account. This page walks you through it, one step at a time.
 
 It looks long, but you only do it **once**. Most of it happens on a computer, in a web browser. Set aside about 20 minutes.
@@ -136,7 +186,7 @@ You don't move or copy any file to the e-reader. KOReader makes a file called `c
 
 **On the e-reader:**
 
-1. Open KOReader's menu → **Tools** → **Aleph sync (Dropbox)** → **Dropbox folder: no folder chosen**. (On some KOReader versions, Aleph sync is under **Tools → More tools**.)
+1. Open KOReader's menu → **Tools** → **Aleph sync (Dropbox, WebDAV)** → **Dropbox folder: no folder chosen**. (On some KOReader versions, Aleph sync is under **Tools → More tools**.)
 2. The **Cloud storage** list opens. Tap the **+** at the top left. In **Add new server**, choose **Dropbox**.
 3. KOReader's **Dropbox server settings** window has four fields. Fill them with anything for now, so KOReader makes the entry:
    - first field, **Name:** `Dropbox`
@@ -181,7 +231,7 @@ Follow points 1–4 of Way A, but type the real codes into the fields: the **ref
 
 ### Check that it works
 
-Open the Dropbox folder list again (**Tools → Aleph sync (Dropbox) → Dropbox folder**) and tap your **Dropbox** entry. With Wi-Fi on, you should see the folders of your Dropbox. 🎉
+Open the Dropbox folder list again (**Tools → Aleph sync (Dropbox, WebDAV) → Dropbox folder**) and tap your **Dropbox** entry. With Wi-Fi on, you should see the folders of your Dropbox. 🎉
 
 If you see *"Could not fetch server's content. Please check your configuration or network connection."*, see **Troubleshooting** below.
 
@@ -198,7 +248,7 @@ Shortcut with Way A: if the second e-reader has no other cloud services set up, 
 Aleph keeps its sync files in one Dropbox folder. Both e-readers must use **the same folder**.
 
 1. Easiest: on your computer, in Dropbox, make a new folder, for example **Aleph sync**.
-2. On the e-reader: **Tools → Aleph sync (Dropbox) → Dropbox folder**.
+2. On the e-reader: **Tools → Aleph sync (Dropbox, WebDAV) → Dropbox folder**.
 3. Tap your **Dropbox** entry, then tap **Aleph sync** to go into it.
 4. At the top of the list, **long-press** *"Long-press here to choose current folder"*, and tap **Choose**.
 5. Aleph says *"Aleph sync: Dropbox folder chosen."* The menu now shows **Dropbox folder: Dropbox /Aleph sync**, and **Sync is on** is ticked.
@@ -206,9 +256,9 @@ Aleph keeps its sync files in one Dropbox folder. Both e-readers must use **the 
 
 ## Step 8: The first sync
 
-On **each** e-reader, once: **Tools → Aleph sync (Dropbox) → Send every book's state now**. Aleph sends where you are in every book, your highlights, notes, bookmarks, status and stars. It may take a while with a big library; it tells you how far it got.
+On **each** e-reader, once: **Tools → Aleph sync (Dropbox, WebDAV) → Send every book's state now**. Aleph sends where you are in every book, your highlights, notes, bookmarks, status and stars. It may take a while with a big library; it tells you how far it got.
 
-After that, everything is automatic: Aleph syncs when Wi-Fi comes on, when Home opens and after you close a book. You can also tap **Sync** in the **Quick settings** widget on Home, **Sync now** in the reader menu, or **Sync now** in Tools → Aleph sync (Dropbox). See **[Sync two e-readers](Sync-Two-E-Readers)** for what is synced and how.
+After that, everything is automatic: Aleph syncs when Wi-Fi comes on, when Home opens and after you close a book. You can also tap **Sync** in the **Quick settings** widget on Home, **Sync now** in the reader menu, or **Sync now** in Tools → Aleph sync (Dropbox, WebDAV). See **[Sync two e-readers](Sync-Two-E-Readers)** for what is synced and how.
 
 ## Optional: reading statistics
 
@@ -235,7 +285,7 @@ This has nothing to do with how much you have read: KOReader only lets you choos
 Then tap **Cloud sync**, choose your **Dropbox** entry and a folder (Aleph's folder is fine). Do the same on the other e-reader.
 
 **Aleph sync says "no folder chosen" or Sync is off.**
-Aleph's own sync is set separately from the reading statistics: **Tools → Aleph sync (Dropbox) → Dropbox folder**, choose the folder (step 7), then **Send every book's state now** once on each e-reader (step 8).
+Aleph's own sync is set separately from the reading statistics: **Tools → Aleph sync (Dropbox, WebDAV) → Dropbox folder**, choose the folder (step 7), then **Send every book's state now** once on each e-reader (step 8).
 
 **My codes went back to `x` after editing `cloudstorage.lua`.**
 KOReader was still running and saved over the file when it closed. Exit KOReader *before* connecting USB, then edit the file again.
@@ -247,6 +297,6 @@ You chose an entry of another type (WebDAV, FTP). Choose the Dropbox one.
 The refresh token does not expire, but it stops working if you delete the app at dropbox.com/developers, change its permissions, or disconnect it under Dropbox **Settings → Connected apps**. Make a new refresh token (steps 4 and 5) and put it in KOReader on both e-readers.
 
 **The other e-reader's changes do not show up.**
-Both e-readers must use the **same** Dropbox account and the **same** folder: check **Tools → Aleph sync (Dropbox) → Sync status** on each.
+Both e-readers must use the **same** Dropbox account and the **same** folder: check **Tools → Aleph sync (Dropbox, WebDAV) → Sync status** on each.
 
 **Keep your codes private.** Don't post screenshots of the Cloud storage settings or of `cloudstorage.lua`. If you shared them by mistake, go to dropbox.com/developers, open your app, and in **Settings** click **Regenerate** next to the app secret (then redo steps 4–6).

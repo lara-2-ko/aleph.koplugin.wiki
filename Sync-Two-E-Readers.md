@@ -36,13 +36,15 @@ With both: the other device is looked for nearby for 20 seconds; after that the 
 After a sync, the library and book pages show where you are on the other device, for example **"60% on Colorsoft"**.
 
 ## Aleph's own sync (Dropbox)
-Aleph can also sync two e-readers by itself through Dropbox, without Syncery: reading position, highlights and notes, page bookmarks, and each book's status and stars.
+Aleph can also sync two e-readers by itself through Dropbox (or, since 1.5.0, a [WebDAV server](WebDAV)), without Syncery: reading position, highlights and notes, page bookmarks, and each book's status and stars.
 
 First, KOReader needs to be connected to your Dropbox: see **[Connect Dropbox to KOReader](Connect-Dropbox)** for a step-by-step guide.
 
-1. In KOReader's menu, open **Tools → Aleph sync (Dropbox) → Dropbox folder** and choose a Dropbox folder from KOReader's Cloud storage list. Do the same on the other e-reader, with the same folder.
+Since Aleph 1.4.7, **Tools → Aleph sync (Dropbox, WebDAV) → Connect Dropbox** does it from your phone in a couple of minutes, and Aleph uses its own Dropbox folder: then skip step 1 below. For a WebDAV server, use **Connect WebDAV** (see [WebDAV sync and library](WebDAV)).
+
+1. In KOReader's menu, open **Tools → Aleph sync (Dropbox, WebDAV) → Dropbox folder** and choose a Dropbox folder from KOReader's Cloud storage list. Do the same on the other e-reader, with the same folder.
 2. The first time, tap **Send every book's state now** on each e-reader.
-3. After that, a book's state is sent when you close it. **Sync** in the **Quick settings** widget on Home, **Sync now** in the reader menu, or **Sync now** in Tools → Aleph sync (Dropbox) sends what is waiting and brings in the other e-reader's changes. Tapped while reading, it also sends the book you are in, with your place in it, so you can pick up the other e-reader straight away.
+3. After that, a book's state is sent when you close it. **Sync** in the **Quick settings** widget on Home, **Sync now** in the reader menu, or **Sync now** in Tools → Aleph sync (Dropbox, WebDAV) sends what is waiting and brings in the other e-reader's changes. Tapped while reading, it also sends the book you are in, with your place in it, so you can pick up the other e-reader straight away.
 
 **Opening a book the other e-reader has been reading.** A moment after the book opens, Aleph offers the other e-reader's place ("Colorsoft is at 24%. Go there?"). If the other e-reader also made highlights or notes in it, the same message says how many, with two buttons: **Go** takes you there and brings them in, **Highlights only** brings them in and keeps your place. With no place to offer, it asks **Bring in**. To bring them in, the book closes and opens again for a moment. Anything that arrives while a book is open is also taken in as soon as you close it.
 
@@ -72,6 +74,6 @@ The four reading goals (the annual one in Settings → Profile; daily, weekly an
 
 KOReader can keep its reading statistics in Dropbox too: **Reading statistics → Settings → Cloud sync**, then choose the same Dropbox account on both e-readers. Aleph then syncs them on its own, a few seconds after you close a book and when Wi-Fi comes on (never while a book is open, at most every 15 minutes), and **Sync** syncs them at once.
 
-Once a day Aleph keeps a copy of the statistics from before, `statistics.sqlite3.aleph-backup`, in KOReader's settings folder. Versions 1.3.43 to 1.3.49 also put copies of one book together and wrongly joined some different books; from 1.3.50 Aleph offers to put the statistics back from that copy (with the reading done since), on each e-reader: **Tools → Aleph sync (Dropbox) → Put reading statistics back**. Until then the statistics are not synced on that e-reader.
+Once a day Aleph keeps a copy of the statistics from before, `statistics.sqlite3.aleph-backup`, in KOReader's settings folder. Versions 1.3.43 to 1.3.49 also put copies of one book together and wrongly joined some different books; from 1.3.50 Aleph offers to put the statistics back from that copy (with the reading done since), on each e-reader: **Tools → Aleph sync (Dropbox, WebDAV) → Put reading statistics back**. Until then the statistics are not synced on that e-reader.
 
 A book that the other e-reader is reading and that is not on this one shows in Continue reading too; tap it to open its Calibre-Web page and download it.

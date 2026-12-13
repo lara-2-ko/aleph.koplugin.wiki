@@ -20,8 +20,32 @@ Each screen orientation and column count keeps its own layout.
 | Reading | Continue reading, Also reading, Finish forecast, Highlight of the day, Word of the day |
 | Statistics | Streak, This week, Today, Reading calendar, Year in reading, Goal pace, **Goals**, **Daily goal**, **Weekly goal**, **Monthly goal**, **Reading DNA**, **Monthly challenge**, **Reading rhythm**, **Year projection**, **Hours read**, **Time read**, **Books and pages**, **Diversity score**, **Reading bingo**, Reading records, When you read, Finished this year |
 | Library | Pick back up, Want to read, Up next in series, Discover, Recently added, **Read**; links to Library, Series, Authors, Collections, History and Search |
-| Device | Light, Quick settings, On device, Clock, **Weather** |
-| Decor | Silverfish, reading companions, Chapter line, Gathering dust, Tree rings, Pages turned, Glyph of the day, Analog clock, **[Literary clock](Literary-Clock)**, Moon phase |
+| Device | Light, Quick settings, On device, Clock, **Weather**, **[Battery](Battery-Widget)** |
+| Decor | Silverfish, reading companions, Chapter line, Gathering dust, Tree rings, Pages turned, Glyph of the day, Analog clock, **[Literary clock](Literary-Clock)**, Moon phase, **Picture** |
+
+## New in 1.5.0
+
+- **Move widgets freely.** Turn on **Settings → Home → Move widgets freely**. In **Customize Home**, a selected widget's bar then has one **Move** button instead of **Earlier** and **Later**: its arrows move the widget to any spot on the page, **Page** to any page, and **Auto** lets it find a place by itself. Tap ✓ when it is where you want it.
+  - **Ways back:** your layout from before the first free move is kept. **Pages → Undo free placement** puts it back, and **Let all widgets flow** puts the page's widgets back in order.
+  - With the setting off, **Earlier** and **Later** move widgets as in BookOrbit.
+- **Width and height.** When editing Home, − and + steppers change a widget's width and height one step at a time. **Settings → Home → Standard widget sizes** gives each widget's own sizes (S, M, L…) instead.
+- **More pages.** **Pages → Add a page** adds a page after the last, up to eight. **Page** on a widget lists every page with how many widgets it has.
+
+<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/settings-home-1.png" alt="Settings → Home" width="260">
+
+### Picture widget
+**+ Add widget → Decor → Picture** shows a picture of your own on Home (PNG or JPEG). The file chooser opens at once: pick a picture on the e-reader. Aleph keeps its own copy, so you can move or delete the original.
+
+- **Tap the widget** for **Change picture**, **Fill the tile** (the edges are trimmed) or **Show the whole picture** (with space around it).
+- Like every widget, it can be any size, and you can add more than one.
+- A very large picture (in file size or pixels) is refused with a message: choose a smaller one.
+
+### Other new widgets
+- **[Battery](Battery-Widget)** (Device): time left, use since the last charge, and a page with the battery's log (sleep, Wi-Fi, Bluetooth, charging and games). After mdgalati's widget, [issue 14](https://github.com/lara-2-ko/aleph.koplugin/issues/14).
+- **The Booksheet** (Reading): the headlines of The Booksheet's paper of book news, with the booksheet plugin installed. **Settings → Home → Book Marks in The Booksheet** adds reviews from Book Marks. Asked for by alexdolina, [issue 12](https://github.com/lara-2-ko/aleph.koplugin/issues/12).
+- **Highlight of the day** can pick from the colours you choose: **Settings → Home → Highlight of the day colours**.
+
+<img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/home-battery-bookshelf-games.png" alt="Battery, The Booksheet and other widgets" width="260">
 
 ## New in 1.4.0
 
@@ -29,7 +53,7 @@ Each screen orientation and column count keeps its own layout.
 
 ![Home pages](https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/edit-home-pages.png)
 
-- **Sync status** (Device): when Aleph sync last worked, with **Sync now**. The full screen is **Tools → Aleph sync (Dropbox) → Sync status**.
+- **Sync status** (Device): when Aleph sync last worked, with **Sync now**. The full screen is **Tools → Aleph sync (Dropbox, WebDAV) → Sync status**.
 - **Calibre-Web** (Library): opens your Calibre-Web books; it shows only when a server is set. See [Calibre-Web](Calibre-Web).
 - **Book pages** show **Book N** and **Next: Book N** for a series, and the time left and the day you would finish.
 
