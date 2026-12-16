@@ -14,6 +14,7 @@
 - [Night profile](Night-Profile)
 - [Owner information](Owner-Information)
 - [Library and sorting](Library-and-Sorting)
+- [Comics](Comics)
 - [Year in books](Year-in-Books)
 - [WebDAV sync and library](WebDAV)
 - [Calibre-Web](Calibre-Web)

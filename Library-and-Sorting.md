@@ -48,6 +48,10 @@ The Library can also show your Calibre-Web books: **Sort and filter → Library 
 
 <table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/sort-and-filter-sources.png" alt="Library sources" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/kindle-library.png" alt="The Kindle library" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/kindle-select-remove.png" alt="Kindle books selected" width="280"></td></tr><tr><td align="center">Library sources</td><td align="center">The Kindle library</td><td align="center">Kindle books selected</td></tr></table>
 
+## Comics (new in 1.5.18)
+
+Comics and manga (CBZ, CBR and the like, or any book in a folder named Comics, Comic or Manga) have a list of their own: **Menu → Comics**, or **Sort and filter → Library → Books / Comics**. Each comic series shows once. See [Comics](Comics).
+
 ## Collections
 **Filter by collection** in Sort and filter, or open **Collections** from Home's Library page.
 
@@ -63,6 +67,12 @@ The Library can also show your Calibre-Web books: **Sort and filter → Library 
 - **Calibre leads for what it placed:** send a book again without a collection and Aleph takes it out. Collections you made on the device, and books you added to them yourself, are never touched.
 - Renaming or deleting a collection that comes from Calibre: Aleph warns that it will come back with its books the next time it reads Calibre's column. To change it for good, change it in Calibre and send the books again.
 - Each book is read once, and again only when its file changes, in the background.
+
+## Series pages (new in 1.5.18)
+
+A series page lists its books in reading order. Tap **Reading order** above the books to sort them another way: **Series, last first**, **Title A–Z** or **Z–A**, **Recently added** or **Added (oldest)**, **Published (newest)** or **(oldest)**. Aleph remembers your choice for every series page. The read count and **Up next** at the top always follow the reading order.
+
+<table><tr><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/series-page-comics.png" alt="A series page" width="280"></td><td><img src="https://raw.githubusercontent.com/lara-2-ko/aleph.koplugin/main/screenshots/series-sort-menu.png" alt="Sort by on a series page" width="280"></td></tr><tr><td align="center">A series page</td><td align="center">Sort by on a series page</td></tr></table>
 
 ## Book pages
 - **Tap the author's name** (new in 1.3.0) to see their other books.
