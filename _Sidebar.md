@@ -17,6 +17,7 @@
 - [Year in books](Year-in-Books)
 - [WebDAV sync and library](WebDAV)
 - [Calibre-Web](Calibre-Web)
+- [BookOrbit sync](BookOrbit-Sync)
 - [Search](Search)
 - [Coloured bookmarks](Coloured-Bookmarks)
 - [X-Ray](X-Ray)

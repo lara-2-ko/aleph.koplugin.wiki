@@ -75,6 +75,6 @@ If a problem stays, open an [issue](https://github.com/lara-2-ko/aleph.koplugin/
 
 ## BookOrbit as the library (experimental)
 
-Set **Server** to **BookOrbit** and enter an OPDS username and password made in BookOrbit (the address alone gets `/api/v1/opds`). You can browse, search, see covers and download. Reading progress and highlights are not synced with BookOrbit, there is no **Update**, and audiobooks are not listed. **This has not yet been tried against a real BookOrbit server**, so please report what you find.
+Set **Server** to **BookOrbit** and enter an OPDS username and password made in BookOrbit (the address alone gets `/api/v1/opds`). You can browse, search, see covers and download. Reading progress is synced separately, with a different account: see [BookOrbit sync](BookOrbit-Sync). There is no **Update**, and audiobooks are not listed. **This has not yet been tried against a real BookOrbit server**, so please report what you find.
 
 The password is kept as typed in KOReader's settings.
