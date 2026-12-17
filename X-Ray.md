@@ -60,6 +60,32 @@ Add a key for **Claude, OpenAI, Gemini** or another OpenAI-style service in **Se
 - **The book before:** for a book in a series (not the first). If the previous book is in your library and has its own Story on this device, the recap is written from that. Otherwise the AI is asked what it knows from the title alone, and the answer is marked as such, since it can be wrong.
 - **Recap after a break:** when you open a book you haven't read for a while, or one marked On hold, Aleph asks once whether you want the story so far. Nothing is sent unless you say yes.
 
+## Getting an AI key
+The names, cards and underlines need no key. Only the AI features above need one, and Aleph does not provide it: you make a key in your own account with a provider, and that provider bills you (or gives you a free allowance). A chat subscription such as **ChatGPT Plus** or **Claude Pro** does **not** include a key: keys come from the provider's developer site, which is billed separately.
+
+| Provider | Where to make the key | Cost | The key starts with |
+|---|---|---|---|
+| **Gemini** (Google) | [aistudio.google.com](https://aistudio.google.com) → **Get API key** → **Create API key** | Has a free allowance, enough to try X-Ray | `AIza` |
+| **Claude** (Anthropic) | [console.anthropic.com](https://console.anthropic.com) → **API keys** → **Create key** | Buy a few dollars of credit first (**Billing**) | `sk-ant-` |
+| **OpenAI** | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) → **Create new secret key** | Buy a few dollars of credit first (**Billing**) | `sk-` |
+| **Other** | Any service that speaks OpenAI's chat format, such as [OpenRouter](https://openrouter.ai/keys) or a model running on your own computer (LM Studio, Ollama) | Depends on the service | Depends |
+
+Then on the e-reader:
+1. **Settings → X-Ray**: choose the provider (**Claude / OpenAI / Gemini / Other**).
+2. **Key**: type the key exactly as shown (capitals count, no spaces). Afterwards the row shows **Saved · ends in …** with its last four characters, so you can check them against the key on the website.
+3. **Model**: leave it as it is. Change it only if the provider says the model does not exist (providers rename their models; their website lists the current names).
+4. For **Other** only: also fill in **Address** (for example `https://openrouter.ai/api/v1/chat/completions`) and **Model** (a name from the service's list).
+5. Connect to Wi-Fi, open a book, run **Find names in this book** once, then tap **Describe with AI** in its X-Ray.
+
+Tip: keys are long. Copy the key from the website into a note so you can read it while typing it on the e-reader, and delete the note afterwards. Never share the key: anyone who has it can spend your allowance.
+
+## If nothing happens
+- **X-Ray is on** in **Settings → X-Ray**.
+- **The book has been read once:** in the book, **This book → X-Ray → Find names in this book**, then wait for the note that says it is done. Until then X-Ray has no names to show.
+- **The book is an EPUB, FB2, MOBI or similar**, not a PDF or comic.
+- **For the AI features:** a key is saved, Wi-Fi is on, and the provider account has credit or a free allowance left. If the answer is an error, it usually names the cause: a wrong key (type it again), no credit (add some on the provider's site), or an unknown model (use the provider's current model name).
+- The separate **X-Ray plugin** is a different thing: turning it on does not turn on Aleph's X-Ray, and the other way round.
+
 ## Good to know
 - The name finder is simple: it misses some names and lists a few words that aren't names. Use **Not a name** for those.
 - X-Ray's files (`aleph_xray*.lua`) sit in the book's settings folder, next to its highlights.
